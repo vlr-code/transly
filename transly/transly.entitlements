@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  Direct distribution config. Sandbox OFF because:
+	    1. Global double-⌘C detection needs a CGEventTap → Accessibility permission.
+	    2. Reading models from a user-controlled folder outside the container.
+	  For an App Store target we'll add a parallel sandbox-on entitlements file
+	  and compile out the double-⌘C path.
+	-->
+	<key>com.apple.security.cs.disable-library-validation</key>
+	<true/>
+	<key>com.apple.security.network.client</key>
+	<true/>
+</dict>
+</plist>

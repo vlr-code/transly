@@ -1,0 +1,72 @@
+# ──────────────────────────────────────────────────────────────────
+# Private / internal — never publish to GitHub
+# ──────────────────────────────────────────────────────────────────
+
+# Internal engineering / design notes
+CLAUDE.md
+ARCHITECTURE.md
+handoff/
+
+# Local-only signing config. The committed Base.xcconfig (if used) can
+# optionally include this so Xcode/xcodebuild pick up the team automatically.
+Local.xcconfig
+
+# Local Claude / agent state
+.claude/
+.cursorrules
+
+# ──────────────────────────────────────────────────────────────────
+# Xcode / Swift build artefacts
+# ──────────────────────────────────────────────────────────────────
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# Swift Package Manager
+.swiftpm/
+.build/
+# `Package.resolved` IS committed under .xcodeproj — keeps SPM pins reproducible.
+
+# ──────────────────────────────────────────────────────────────────
+# macOS / editor noise
+# ──────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+*.swp
+*.swo
+.idea/
+*.xcuserdatad/
+
+# ──────────────────────────────────────────────────────────────────
+# Logs and produced artefacts
+# ──────────────────────────────────────────────────────────────────
+*.log
+*.app
+*.dSYM
+*.dSYM.zip
+*.ipa
+*.xcarchive
+Transly-*.zip
+
+# Compiled bytecode / packages we don't ship
+*.class
+*.jar
+*.war
+*.py[cod]
+node_modules/
+dist/
+target/
+
+# Large media files
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
