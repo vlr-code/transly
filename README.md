@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/hero.png" alt="Transly — select, hit ⌥C ×2, translated" width="100%">
+</p>
+
 # Transly
 
 > Press ⌘C twice. See the translation. Replace it back where you copied from.
