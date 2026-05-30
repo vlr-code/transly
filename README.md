@@ -11,7 +11,7 @@ models (MLX on Apple Silicon). Hit `⌘C` twice on any selected text — a
 floating, DeepL-style panel appears over whatever you're working in, shows
 the translation, and offers to paste it back in place of the original.
 
-**Free · Apple Silicon · macOS 14+ · 16 languages · 100 % on-device**
+**Free · Apple Silicon · macOS 14+ · 99 languages · 100 % on-device**
 
 No cloud API. No account. No telemetry. Selections never leave your Mac.
 
@@ -152,10 +152,6 @@ fits your Mac. Buttons: Download → Use → Delete.
   to either a regular key combo (`⌥⌘T`) or a modifier-only key (Fn,
   right ⌥, …).
 
-### Appearance
-
-- **Text size** — applies to both source and target blocks in the HUD.
-
 ### Translation
 
 - **Download mirror** — switch between `huggingface.co` and `hf-mirror.com`
@@ -187,6 +183,15 @@ fits your Mac. Buttons: Download → Use → Delete.
 - Design language and several core components (HotkeyManager, BrandButton,
   PermissionsChecker, DesignTokens) borrowed from
   [Dictly](https://github.com/vlr-code/dictly), my menu-bar dictation app.
+
+## Contributors
+
+Huge thanks to everyone who's sent a PR, opened an issue, or just tried
+Transly and reported back.
+
+<a href="https://github.com/vlr-code/transly/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=vlr-code/transly" alt="Contributors" />
+</a>
 
 ## License
 
