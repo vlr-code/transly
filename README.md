@@ -17,8 +17,14 @@ No cloud API. No account. No telemetry. Selections never leave your Mac.
 
 ## Download
 
-Pre-built releases land on the [Releases page](https://github.com/your-username/transly/releases)
-once we cut a binary; for now, build from source — instructions below.
+<p align="center">
+  <a href="https://github.com/vlr-code/transly/releases/latest/download/Transly.zip">
+    <img src="https://img.shields.io/github/v/release/vlr-code/transly?label=Download%20Transly&style=for-the-badge&logo=apple&color=orange" alt="Download latest Transly">
+  </a>
+</p>
+
+A signed, notarized build. Prefer to compile it yourself? See
+[Building from source](#building-from-source) below.
 
 ### Installing
 
